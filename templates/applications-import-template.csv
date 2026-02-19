@@ -1,0 +1,2 @@
+ApplicationName,VendorName,Category,Status,Criticality,PrimaryBusinessOwnerEmail,Department,LicenceModel,LicencesPurchased,BillingFrequency,CostPerPeriod,Currency,PaymentMethod,RenewalDate,AutoRenew,NoticePeriodDays,VendorPortalURL,TrustStatusURL,Notes
+Example CRM,Contoso,SaaS,Active,High,owner@contoso.com,Sales,Per user,50,Annual,12000,USD,Invoice,2026-06-30,Yes,30,https://billing.contoso.example,https://status.contoso.example,Initial import sample
