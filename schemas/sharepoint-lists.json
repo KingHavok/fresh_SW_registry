@@ -1,0 +1,78 @@
+{
+  "site": {
+    "title": "Software Register",
+    "lists": [
+      {
+        "name": "Applications",
+        "template": "GenericList",
+        "fields": [
+          {"name":"ApplicationName","displayName":"Application Name","type":"Text","required":true},
+          {"name":"Status","displayName":"Status","type":"Choice","required":true,"choices":["Proposed","Active","In Review","Retiring","Retired"]},
+          {"name":"Criticality","displayName":"Criticality","type":"Choice","choices":["Low","Medium","High"]},
+          {"name":"PrimaryBusinessOwner","displayName":"Primary Business Owner","type":"User","required":true},
+          {"name":"BillingFrequency","displayName":"Billing Frequency","type":"Choice","choices":["Monthly","Annual","Other"]},
+          {"name":"CostPerBillingPeriod","displayName":"Cost Per Billing Period","type":"Number"},
+          {"name":"RenewalDate","displayName":"Renewal Date","type":"DateTime"},
+          {"name":"AutoRenew","displayName":"Auto Renew","type":"Choice","choices":["Yes","No","Unknown"]},
+          {"name":"NoticePeriodDays","displayName":"Notice Period Days","type":"Number"},
+          {"name":"PaymentReference","displayName":"Payment Reference","type":"Text"},
+          {"name":"Source","displayName":"Source","type":"Choice","required":true,"choices":["Manual","Imported","Software Request"]},
+          {"name":"Notes","displayName":"Notes","type":"Note"}
+        ],
+        "indexedColumns": ["Status", "RenewalDate"]
+      },
+      {
+        "name": "Vendors",
+        "template": "GenericList",
+        "fields": [
+          {"name":"VendorName","displayName":"Vendor Name","type":"Text","required":true},
+          {"name":"Website","displayName":"Website","type":"URL"},
+          {"name":"SupportEmail","displayName":"Support Contact Email","type":"Text"}
+        ]
+      },
+      {
+        "name": "Departments",
+        "template": "GenericList",
+        "fields": [
+          {"name":"DepartmentName","displayName":"Department Name","type":"Text","required":true},
+          {"name":"CostCentre","displayName":"Cost Centre","type":"Text"}
+        ]
+      },
+      {
+        "name": "Software Requests",
+        "template": "GenericList",
+        "fields": [
+          {"name":"RequestTitle","displayName":"Request Title","type":"Text","required":true},
+          {"name":"BusinessNeed","displayName":"Business Problem / Need","type":"Note"},
+          {"name":"DesiredOutcome","displayName":"Desired Outcome","type":"Note"},
+          {"name":"Urgency","displayName":"Urgency","type":"Choice","choices":["Low","Medium","High"]},
+          {"name":"Status","displayName":"Status","type":"Choice","required":true,"choices":["New","Under Review","More Info Required","Approved","Rejected"]}
+        ]
+      },
+      {
+        "name": "Licence Assignments",
+        "template": "GenericList",
+        "fields": [
+          {"name":"User","displayName":"User","type":"User","required":true},
+          {"name":"LicenceType","displayName":"Licence Type","type":"Text"},
+          {"name":"AssignedDate","displayName":"Assigned Date","type":"DateTime"},
+          {"name":"Notes","displayName":"Notes","type":"Note"}
+        ]
+      },
+      {
+        "name": "Integrations",
+        "template": "GenericList",
+        "fields": [
+          {"name":"IntegrationType","displayName":"Integration Type","type":"Choice","choices":["API","SSO","File export","Manual"]},
+          {"name":"Criticality","displayName":"Criticality","type":"Choice","choices":["Low","Medium","High"]},
+          {"name":"Notes","displayName":"Notes","type":"Note"}
+        ]
+      },
+      {
+        "name": "Contracts",
+        "template": "DocumentLibrary",
+        "fields": []
+      }
+    ]
+  }
+}
